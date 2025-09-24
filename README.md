@@ -57,6 +57,4 @@ Riverpod is chosen for its compile-time safety, testability, and powerful depend
     flutter run
     ```
 
-## Recorded Video
 
-As an AI, I am unable to provide a recorded video of the performed task. However, the instructions above should help you set up and run the application to see the features in action.
